@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maler Knoll e.K. | ehem. Feige | Kempten</title>
+<meta name="description" content="Maler Knoll e.K. (ehem. Feige) in Kempten: Raumgestaltung, Kalkpresstechnik, Bodenbeläge, Wärmedämmung, Schimmel- und Betonsanierung in dritter Generation.">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  :root {
+    --violet: #322473;
+    --violet-deep: #1b1242;
+    --violet-tint: #f1eef9;
+    --coral: #e84826;
+    --coral-dark: #c23314;
+    --paper: #fbfaf7;
+    --white: #ffffff;
+    --ink: #191722;
+    --muted: #585569;
+    --border: #dcd6e8;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --ease: cubic-bezier(.22, .68, .24, 1);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    color: var(--ink);
+    background-color: var(--paper);
+    background-image: radial-gradient(rgba(50, 36, 115, 0.05) 1px, transparent 0);
+    background-size: 22px 22px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+  .top-notice {
+    background: var(--violet-deep);
+    color: #eae6f7;
+    font-size: 12.5px;
+    text-align: center;
+    padding: 7px 14px;
+    border-bottom: 2px solid var(--coral);
+  }
+
+  /* Kopfzeile mit kompaktem Hover-Dropdown-Menü */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 45;
+    background: rgba(251, 250, 247, 0.96);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    transition: box-shadow .3s var(--ease);
+  }
+  header.scrolled { box-shadow: 0 6px 20px rgba(27, 18, 66, 0.07); }
+  .nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 76px;
+    gap: 16px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+  .brand-emblem { width: 54px; height: 46px; flex: 0 0 auto; }
+  .brand-words { line-height: 1.04; }
+  .brand-words .w1 {
+    display: block;
+    font-size: 17px;
+    font-weight: 800;
+    color: transparent;
+    -webkit-text-stroke: 1.2px var(--violet);
+  }
+  .brand-words .w2 {
+    display: block;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: .04em;
+    color: var(--violet);
+  }
+  .brand-words .w3 {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .tel-btn {
+    background: var(--violet);
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 14px;
+    white-space: nowrap;
+    transition: background .25s var(--ease);
+  }
+  .tel-btn:hover { background: var(--coral); }
+
+  /* Hover-Menü-Ordner */
+  .menu-dropdown {
+    position: relative;
+  }
+  .menu-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--white);
+    border: 1.5px solid var(--violet);
+    color: var(--violet);
+    padding: 9px 18px;
+    border-radius: 4px;
+    font: inherit;
+    font-size: 14.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .25s var(--ease), color .25s var(--ease);
+  }
+  .menu-dropdown:hover .menu-pill,
+  .menu-dropdown.open .menu-pill {
+    background: var(--violet);
+    color: #fff;
+  }
+  .menu-chevron {
+    font-size: 11px;
+    transition: transform .25s var(--ease);
+  }
+  .menu-dropdown:hover .menu-chevron,
+  .menu-dropdown.open .menu-chevron {
+    transform: rotate(180deg);
+  }
+  .dropdown-panel {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    min-width: 220px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--coral);
+    border-radius: 4px;
+    box-shadow: 0 18px 36px rgba(27, 18, 66, 0.14);
+    padding: 8px 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity .22s var(--ease), transform .22s var(--ease), visibility .22s;
+  }
+  .menu-dropdown:hover .dropdown-panel,
+  .menu-dropdown:focus-within .dropdown-panel,
+  .menu-dropdown.open .dropdown-panel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  .dropdown-panel a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 11px 20px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--violet-deep);
+    transition: background .2s, color .2s, padding-left .2s;
+  }
+  .dropdown-panel a span {
+    font-size: 12px;
+    color: var(--coral);
+    opacity: 0;
+    transition: opacity .2s;
+  }
+  .dropdown-panel a:hover {
+    background: var(--violet-tint);
+    color: var(--coral-dark);
+    padding-left: 24px;
+  }
+  .dropdown-panel a:hover span { opacity: 1; }
+
+  /* 1. Hero: Links Slogan, rechts großer Schmetterling, darunter kleine 4 Stilarten */
+  .hero-atelier {
+    padding: 68px 0 76px;
+    border-bottom: 1px solid var(--border);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.12fr .88fr;
+    gap: 48px;
+    align-items: center;
+  }
+  .hero-left {
+    position: relative;
+    padding-left: 24px;
+    border-left: 4px solid var(--coral);
+  }
+  .hero-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--violet);
+    margin-bottom: 16px;
+  }
+  .hero-atelier h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(34px, 4.4vw, 52px);
+    line-height: 1.12;
+    color: var(--violet-deep);
+    margin: 0 0 20px;
+  }
+  .hero-atelier h1 span {
+    display: inline-block;
+    color: var(--coral);
+    font-style: italic;
+  }
+  .hero-lead {
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 540px;
+    margin: 0 0 30px;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+  }
+  .btn-solid-violet {
+    background: var(--violet);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 14px 26px;
+    border-radius: 4px;
+    transition: background .25s var(--ease), transform .25s var(--ease);
+  }
+  .btn-solid-violet:hover { background: var(--coral); transform: translateY(-2px); }
+  .btn-outline-coral {
+    text-decoration: none;
+    color: var(--coral-dark);
+    font-weight: 600;
+    padding: 13px 22px;
+    border: 1.5px solid var(--coral);
+    border-radius: 4px;
+    transition: background .25s var(--ease), color .25s var(--ease);
+  }
+  .btn-outline-coral:hover { background: var(--coral); color: #fff; }
+
+  /* Rechts: Großer Schmetterling als zentrales Emblem */
+  .hero-butterfly-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    position: relative;
+  }
+  .butterfly-halo {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(232, 72, 38, 0.10) 0%, rgba(50, 36, 115, 0.06) 55%, transparent 72%);
+    display: grid;
+    place-items: center;
+    border: 1px dashed var(--border);
+  }
+  .hero-big-butterfly {
+    width: 156px;
+    height: 132px;
+    filter: drop-shadow(0 14px 22px rgba(50, 36, 115, 0.16));
+    animation: flutter 6s ease-in-out infinite;
+  }
+  @keyframes flutter {
+    0%, 100% { transform: translateY(0) rotate(-3deg) scale(1); }
+    50% { transform: translateY(-8px) rotate(3deg) scale(1.03); }
+  }
+  .butterfly-caption {
+    margin-top: 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  /* Darunter: Die 4 Stilarten klein & fein */
+  .styles-strip {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .style-chip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--violet-deep);
+    transition: transform .25s var(--ease), border-color .25s;
+  }
+  .style-chip:hover {
+    transform: translateY(-2px);
+    border-color: var(--violet);
+  }
+  .style-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+    flex: 0 0 auto;
+  }
+  .d1 { background: #221754; }
+  .d2 { background: #322473; }
+  .d3 { background: #5a48a8; }
+  .d4 { background: #e84826; }
+  .style-chip small {
+    margin-left: auto;
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 700;
+  }
+
+  /* Gemeinsame Sektionsstile */
+  .section { padding: 84px 0; }
+  .section-white { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .sec-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 34px;
+  }
+  .kicker {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--coral-dark);
+    margin: 0 0 6px;
+  }
+  h2 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(28px, 3.6vw, 40px);
+    line-height: 1.14;
+    color: var(--violet-deep);
+    margin: 0;
+  }
+  .sec-hint { margin: 0; font-size: 14px; color: var(--muted); }
+
+  /* 2. Portrait & Netzwerk */
+  .portrait-band {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 48px;
+    align-items: center;
+  }
+  .portrait-band p {
+    color: var(--muted);
+    font-size: 16.5px;
+    margin: 16px 0;
+  }
+  .portrait-highlight {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--violet);
+    border-radius: 4px;
+    padding: 30px;
+  }
+  .portrait-highlight blockquote {
+    margin: 0 0 18px;
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.5;
+    color: var(--violet-deep);
+  }
+  .portrait-highlight p {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+  }
+
+  /* 3. Galerie (Mosaik) */
+  .mosaic {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 18px;
+  }
+  .tile {
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+    background: var(--violet-tint);
+    border: 1px solid var(--border);
+    cursor: pointer;
+    grid-column: span 4;
+    aspect-ratio: 4 / 3;
+    transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+  }
+  .tile.wide {
+    grid-column: span 8;
+    aspect-ratio: 16 / 9;
+  }
+  .tile:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(27, 18, 66, 0.12);
+  }
+  .tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .55s var(--ease);
+  }
+  .tile:hover img { transform: scale(1.04); }
+  .tile figcaption {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--violet-deep);
+    padding: 5px 12px;
+    border-radius: 3px;
+    font-size: 12.5px;
+    font-weight: 600;
+  }
+
+  /* 4. Leistungen als aufklappbares Musterbuch (Akkordeon) */
+  .musterbuch-layout {
+    display: grid;
+    grid-template-columns: .82fr 1.18fr;
+    gap: 52px;
+    align-items: stretch;
+  }
+  .musterbuch-intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .musterbuch-intro p {
+    color: var(--muted);
+    font-size: 16.5px;
+    margin: 16px 0 28px;
+  }
+  .kalk-card {
+    position: relative;
+    background: var(--violet-deep);
+    color: #fff;
+    padding: 28px;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .kalk-card svg {
+    position: absolute;
+    right: -12px;
+    bottom: -12px;
+    width: 110px;
+    height: 95px;
+    opacity: .16;
+    pointer-events: none;
+  }
+  .kalk-card h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 22px;
+    margin: 0 0 10px;
+    color: #ff9c85;
+  }
+  .kalk-card p {
+    margin: 0;
+    font-size: 14.5px;
+    color: #e3dff3;
+    position: relative;
+    z-index: 2;
+  }
+
+  .accordion {
+    border-top: 2px solid var(--violet);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .acc-item {
+    border-bottom: 1px solid var(--border);
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .acc-trigger {
+    width: 100%;
+    background: none;
+    border: 0;
+    padding: 26px 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+    cursor: pointer;
+    transition: color .25s var(--ease);
+  }
+  .acc-title {
+    display: block;
+    font-family: var(--serif);
+    font-size: clamp(26px, 2.8vw, 34px);
+    line-height: 1.15;
+    color: var(--violet-deep);
+    transition: color .25s var(--ease), transform .25s var(--ease);
+  }
+  .acc-sub {
+    display: block;
+    font-family: var(--sans);
+    font-size: 13.5px;
+    color: var(--muted);
+    margin-top: 6px;
+    font-weight: 400;
+  }
+  .acc-trigger:hover .acc-title { color: var(--coral); transform: translateX(4px); }
+  .acc-plus {
+    width: 38px;
+    height: 38px;
+    border-radius: 4px;
+    border: 1.5px solid var(--border);
+    display: grid;
+    place-items: center;
+    font-family: var(--sans);
+    font-size: 22px;
+    color: var(--violet);
+    flex: 0 0 auto;
+    transition: transform .3s var(--ease), background .25s, color .25s, border-color .25s;
+  }
+  .acc-item.open .acc-plus {
+    transform: rotate(45deg);
+    background: var(--coral);
+    border-color: var(--coral);
+    color: #fff;
+  }
+  .acc-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .4s var(--ease);
+  }
+  .acc-item.open .acc-body { max-height: 340px; }
+  .acc-body ul {
+    list-style: none;
+    margin: 0;
+    padding: 0 6px 26px;
+    display: grid;
+    gap: 10px;
+    color: var(--muted);
+    font-size: 16px;
+  }
+  .acc-body li::before {
+    content: "• ";
+    color: var(--coral);
+    font-weight: 900;
+    margin-right: 6px;
+  }
+
+  /* 5. Kontakt */
+  .contact-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .contact-details p {
+    margin: 14px 0;
+    color: var(--muted);
+    font-size: 16px;
+  }
+  .contact-details a {
+    color: var(--violet);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--border);
+    transition: color .2s, border-color .2s;
+  }
+  .contact-details a:hover { color: var(--coral); border-color: var(--coral); }
+
+  .contact-form {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 28px;
+    display: grid;
+    gap: 14px;
+  }
+  label { display: block; font-size: 13.5px; font-weight: 600; color: var(--violet-deep); margin-bottom: 5px; }
+  input, textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font: inherit;
+    background: var(--paper);
+    transition: border-color .25s var(--ease), background .25s var(--ease);
+  }
+  input:focus, textarea:focus { outline: none; border-color: var(--violet); background: #fff; }
+  textarea { min-height: 110px; resize: vertical; }
+  .submit-btn {
+    background: var(--violet);
+    color: #fff;
+    border: 0;
+    padding: 14px 24px;
+    border-radius: 4px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .25s var(--ease), transform .25s var(--ease);
+  }
+  .submit-btn:hover { background: var(--coral); transform: translateY(-2px); }
+  .small-note { margin: 0; font-size: 12.5px; color: var(--muted); }
+
+  /* Rechtliches & Footer */
+  .legal-sec {
+    background: var(--violet-tint);
+    border-top: 1px solid var(--border);
+    padding: 40px 0;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .legal-sec h3 { font-size: 16px; color: var(--violet-deep); margin: 0 0 6px; }
+  .legal-sec p { margin: 0 0 16px; }
+  footer {
+    background: var(--violet-deep);
+    color: #d7d2ec;
+    padding: 22px 0;
+    font-size: 13.5px;
+  }
+  .foot-flex { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer a { color: #fff; margin-right: 18px; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  /* Lightbox */
+  .lb {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: rgba(20, 14, 52, 0.92);
+    display: none;
+    place-items: center;
+    padding: 20px;
+  }
+  .lb.open { display: grid; }
+  .lb img { max-width: 92vw; max-height: 84vh; border-radius: 4px; }
+  .lb button {
+    position: fixed;
+    top: 18px;
+    right: 22px;
+    background: var(--coral);
+    color: #fff;
+    border: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    font-size: 22px;
+    cursor: pointer;
+  }
+
+  /* Scroll-Transitions */
+  .js .reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .75s var(--ease), transform .75s var(--ease);
+  }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 900px) {
+    .hero-grid, .musterbuch-layout, .portrait-band, .contact-split { grid-template-columns: 1fr; }
+    .styles-strip { grid-template-columns: repeat(2, 1fr); }
+    .tile, .tile.wide { grid-column: span 6; aspect-ratio: 4 / 3; }
+  }
+  @media (max-width: 560px) {
+    .tel-btn { display: none; }
+    .styles-strip { grid-template-columns: 1fr; }
+    .tile, .tile.wide { grid-column: span 12; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    .js .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="top-notice">Entwurf für Maler Knoll e.K. (ehem. Feige), Kempten — basierend auf maler-knoll.de</div>
+
+<header id="hdr">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top" aria-label="Maler Knoll e.K., Startseite">
+      <svg class="brand-emblem" viewBox="0 0 120 105" aria-hidden="true">
+        <rect x="48" y="16" width="66" height="84" rx="8" fill="#322473"/>
+        <circle cx="64" cy="79" r="2.2" fill="#8b80c4" opacity=".65"/>
+        <circle cx="76" cy="79" r="2.2" fill="#8b80c4" opacity=".65"/>
+        <circle cx="88" cy="79" r="2.2" fill="#8b80c4" opacity=".65"/>
+        <circle cx="100" cy="79" r="2.2" fill="#8b80c4" opacity=".65"/>
+        <circle cx="64" cy="90" r="2.2" fill="#c7b299" opacity=".65"/>
+        <circle cx="76" cy="90" r="2.2" fill="#c7b299" opacity=".65"/>
+        <circle cx="88" cy="90" r="2.2" fill="#c7b299" opacity=".65"/>
+        <circle cx="100" cy="90" r="2.2" fill="#c7b299" opacity=".65"/>
+        <text x="53" y="68" fill="#6b5fa6" font-family="Arial, sans-serif" font-weight="900" font-size="38" transform="rotate(-14 75 55)">AK</text>
+        <path d="M52 28 C34 14, 24 22, 32 34 C37 41, 47 36, 52 31 Z" fill="#e84826"/>
+        <path d="M52 31 C36 35, 34 46, 45 48 C51 49, 53 40, 52 31 Z" fill="#d43515"/>
+        <path d="M55 27 C64 7, 79 9, 75 24 C72 34, 61 33, 55 30 Z" fill="#f35832"/>
+        <path d="M55 30 C68 31, 74 42, 63 47 C56 50, 54 40, 55 30 Z" fill="#e84826"/>
+        <circle cx="38" cy="24" r="1.8" fill="#20164d"/>
+        <circle cx="68" cy="17" r="1.8" fill="#20164d"/>
+        <path d="M53 26 L47 16 M55 26 L58 14" stroke="#20164d" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-words">
+        <span class="w1">maler</span>
+        <span class="w2">KNOLL <small style="font-size:10px;font-weight:800">e.K.</small></span>
+        <span class="w3">ehem. FEIGE</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <a class="tel-btn" href="tel:+4983152726180">0831 / 52726180</a>
+
+      <div class="menu-dropdown" id="menuDropdown">
+        <button class="menu-pill" id="menuBtn" type="button" aria-expanded="false" aria-controls="dropdownPanel">
+          <span>Menü</span>
+          <span class="menu-chevron">▼</span>
+        </button>
+        <nav class="dropdown-panel" id="dropdownPanel" aria-label="Hauptmenü">
+          <a href="#portrait">Portrait <span>→</span></a>
+          <a href="#galerie">Galerie <span>→</span></a>
+          <a href="#leistungen">Leistungen <span>→</span></a>
+          <a href="#kontakt">Kontakt <span>→</span></a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. Hero: Links Slogan, rechts großer Schmetterling, darunter kleine 4 Stilarten -->
+<section class="hero-atelier">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-left reveal">
+        <div class="hero-badge">Malerfachbetrieb in 3. Generation · Kempten</div>
+        <h1>Räumen ein neues, individuelles <span>„Gesicht“</span> verleihen.</h1>
+        <p class="hero-lead">Herzlich willkommen bei Maler Knoll e.K. (ehem. Feige) – wir entführen Sie in die Welt der Farbe und gestalten Decken, Wände, Böden und Möbel ganz nach Ihrem Stil.</p>
+        <div class="hero-actions">
+          <a class="btn-solid-violet" href="#kontakt">Direkt Kontakt aufnehmen</a>
+          <a class="btn-outline-coral" href="#galerie">Räume &amp; Arbeiten entdecken</a>
+        </div>
+      </div>
+
+      <div class="hero-butterfly-stage reveal">
+        <div class="butterfly-halo">
+          <svg class="hero-big-butterfly" viewBox="0 0 80 68" aria-hidden="true">
+            <path d="M38 30 C16 12, 3 22, 13 38 C19 47, 32 41, 38 34 Z" fill="#e84826"/>
+            <path d="M38 34 C18 40, 16 54, 30 57 C37 58, 40 46, 38 34 Z" fill="#cf3516"/>
+            <path d="M42 29 C54 4, 73 7, 68 26 C64 38, 50 37, 42 33 Z" fill="#f35a34"/>
+            <path d="M42 33 C59 35, 67 49, 53 55 C44 59, 41 46, 42 33 Z" fill="#e84826"/>
+            <circle cx="21" cy="25" r="2.2" fill="#1e144a"/>
+            <circle cx="59" cy="17" r="2.2" fill="#1e144a"/>
+            <path d="M39 28 L31 15 M42 28 L46 13" stroke="#1e144a" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="butterfly-caption">Kompetenz &amp; Kreativität · Albert-Einstein-Str. 3</div>
+      </div>
+    </div>
+
+    <div class="styles-strip reveal">
+      <div class="style-chip"><span class="style-dot d1"></span>Modern <small>01</small></div>
+      <div class="style-chip"><span class="style-dot d2"></span>Puristisch <small>02</small></div>
+      <div class="style-chip"><span class="style-dot d3"></span>Klassisch <small>03</small></div>
+      <div class="style-chip"><span class="style-dot d4"></span>Mediterran <small>04</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Portrait & Netzwerk -->
+<section id="portrait" class="section section-white">
+  <div class="wrap portrait-band">
+    <div class="reveal">
+      <p class="kicker">Portrait</p>
+      <h2>Entspannung, Kreativität und Werterhalt.</h2>
+      <p>Erleben Sie mit uns sonnendurchflutete Badezimmer, die jeden Morgen ein Lächeln auf Ihre Lippen zaubern, oder Wohnräume, die sich durch Licht und Techniken in spanische Fincas verwandeln und Ihnen so jeden Abend ein Gefühl von Urlaub vermitteln.</p>
+      <p>Gerne helfen wir Ihnen auch dabei, Geld zu sparen: durch Wärmedämmung und werterhaltende Maßnahmen wie Schimmel- und Betonsanierung, aber auch durch die Pflege und Erhaltung von Holzoberflächen an Fassaden oder Möbeln.</p>
+    </div>
+
+    <div class="portrait-highlight reveal">
+      <blockquote>„Wenn Sie Kompetenz und Kreativität suchen, dann sind wir der richtige Ansprechpartner – und das bereits in der dritten Generation.“</blockquote>
+      <p><strong>Service „aus einer Hand“:</strong> Und was wir nicht selbst für Sie erledigen können, organisieren wir gerne durch unser Netzwerk von hochqualifizierten Handwerkern.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Galerie (Mosaik mit allen 9 Projektfotos) -->
+<section id="galerie" class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">Galerie</p>
+        <h2>Einblicke in unsere Raumgestaltung.</h2>
+      </div>
+      <p class="sec-hint">Tippen oder klicken Sie auf ein Foto zum Vergrößern.</p>
+    </div>
+
+    <div class="mosaic">
+      <figure class="tile wide reveal"><img src="projekt-2.jpg" alt="Wohnraum mit Flügel und roter Akzentwand"><figcaption>Farbharmonie &amp; Akzentfläche</figcaption></figure>
+      <figure class="tile reveal"><img src="projekt-3.jpg" alt="Arbeitsbereich mit dekorativer Spachteltechnik"><figcaption>Spachteltechnik im Arbeitsraum</figcaption></figure>
+      <figure class="tile reveal"><img src="projekt-4.jpg" alt="Natursteinimitation hinter massivem Holzschrank"><figcaption>Natursteinimitation (kein Kunststoff)</figcaption></figure>
+      <figure class="tile reveal"><img src="projekt-5.jpg" alt="Schlafbereich mit gold-grüner Wandgestaltung"><figcaption>Edle Oberflächen &amp; Lichtspiel</figcaption></figure>
+      <figure class="tile reveal"><img src="projekt-6.jpg" alt="Treppenhaus und Wohnbereich in warmen Farbtönen"><figcaption>Treppenhaus &amp; Wandgestaltung</figcaption></figure>
+      <figure class="tile reveal"><img src="projekt-7.jpg" alt="Künstlerische Wandgestaltung mit Schrift und Metallringen"><figcaption>Individuelle Wandkunst</figcaption></figure>
+      <figure class="tile wide reveal"><img src="projekt-8.jpg" alt="Großzügiger Raum mit Waldmotiv und Spiegeln"><figcaption>Ganzheitliches Raumkonzept</figcaption></figure>
+      <figure class="tile wide reveal"><img src="projekt-9.jpg" alt="Stimmungsvolle Gastronomie- und Wandgestaltung"><figcaption>Wandflächen &amp; Lichtführung</figcaption></figure>
+      <figure class="tile reveal"><img src="projekt-1.jpg" alt="Sonnendurchflutetes Bad mit runder Wanne"><figcaption>Badgestaltung</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Leistungen als aufklappbares Musterbuch (Akkordeon) -->
+<section id="leistungen" class="section section-white">
+  <div class="wrap musterbuch-layout">
+    <div class="musterbuch-intro reveal">
+      <div>
+        <p class="kicker">Leistungen</p>
+        <h2>Alles, damit Sie sich in Ihren vier Wänden wohlfühlen.</h2>
+        <p>Öffnen Sie die einzelnen Bereiche, um alle Arbeiten von Maler Knoll e.K. im Überblick zu sehen.</p>
+      </div>
+
+      <div class="kalk-card">
+        <svg viewBox="0 0 80 68" aria-hidden="true">
+          <path d="M38 30 C16 12, 3 22, 13 38 C19 47, 32 41, 38 34 Z" fill="#ffffff"/>
+          <path d="M38 34 C18 40, 16 54, 30 57 C37 58, 40 46, 38 34 Z" fill="#ffffff"/>
+          <path d="M42 29 C54 4, 73 7, 68 26 C64 38, 50 37, 42 33 Z" fill="#ffffff"/>
+          <path d="M42 33 C59 35, 67 49, 53 55 C44 59, 41 46, 42 33 Z" fill="#ffffff"/>
+        </svg>
+        <h3>Kalkpresstechnik – Stucco Antico &amp; Stucco Veneziano</h3>
+        <p>Eine kreative Wandgestaltung, die schon seit der Antike verwendet wird. Durch Kreativität und jahrelange Weiterentwicklung lassen sich Form und Farbe heute ganz individuell anpassen.</p>
+      </div>
+    </div>
+
+    <div class="accordion reveal">
+      <div class="acc-item">
+        <button class="acc-trigger" type="button" aria-expanded="false">
+          <span class="acc-label">
+            <span class="acc-title">Raumgestaltung</span>
+            <span class="acc-sub">Wandgestaltung, Tapeten &amp; besondere Oberflächen</span>
+          </span>
+          <span class="acc-plus">+</span>
+        </button>
+        <div class="acc-body">
+          <ul>
+            <li>Klassische Wandgestaltung</li>
+            <li>Trendige Tapeten</li>
+            <li>Ausgefallene Oberflächen (z. B. Kalkpresstechnik)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger" type="button" aria-expanded="false">
+          <span class="acc-label">
+            <span class="acc-title">Bodenbeläge</span>
+            <span class="acc-sub">Holz, Laminat, Design-Beläge &amp; Kalkspachtelböden</span>
+          </span>
+          <span class="acc-plus">+</span>
+        </button>
+        <div class="acc-body">
+          <ul>
+            <li>Holz</li>
+            <li>Laminat</li>
+            <li>Design-Beläge</li>
+            <li>Hochwertige, gespachtelte Bodenbeläge auf Kalkbasis</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger" type="button" aria-expanded="false">
+          <span class="acc-label">
+            <span class="acc-title">Rund ums Haus</span>
+            <span class="acc-sub">Wärmedämmung, Fassade am PC, Balkon, Beton &amp; Böden</span>
+          </span>
+          <span class="acc-plus">+</span>
+        </button>
+        <div class="acc-body">
+          <ul>
+            <li>Wärmedämmverbundsystem</li>
+            <li>Fassadengestaltung (am PC)</li>
+            <li>Balkon und Betonsanierung</li>
+            <li>Bodenbeschichtungen</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger" type="button" aria-expanded="false">
+          <span class="acc-label">
+            <span class="acc-title">Raumklima &amp; Sonstiges</span>
+            <span class="acc-sub">Entfeuchtung, Schimmel, Natursteinimitation &amp; Holz</span>
+          </span>
+          <span class="acc-plus">+</span>
+        </button>
+        <div class="acc-body">
+          <ul>
+            <li>Entfeuchtung bei Wasserschäden</li>
+            <li>Schimmelsanierung</li>
+            <li>Natursteinimitation (kein Kunststoff)</li>
+            <li>Renovierung sämtlicher äußeren Holzflächen</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Kontakt -->
+<section id="kontakt" class="section">
+  <div class="wrap contact-split">
+    <div class="contact-details reveal">
+      <p class="kicker">Kontakt</p>
+      <h2>Wir freuen uns auf Sie.</h2>
+      <p><strong>Maler Knoll e.K.</strong><br>
+         ehem. Feige<br>
+         Albert-Einstein-Str. 3<br>
+         87437 Kempten</p>
+      <p>Tel. <a href="tel:+4983152726180">0831 / 52726180</a><br>
+         mobil: <a href="tel:+491708240901">0170 / 8240901</a><br>
+         E-Mail: <a href="mailto:info@maler-knoll.de">info@maler-knoll.de</a><br>
+         <a href="https://www.maler-knoll.de" target="_blank" rel="noopener">www.maler-knoll.de</a></p>
+    </div>
+
+    <form class="contact-form reveal" id="mailForm">
+      <div><label for="cName">Name</label><input id="cName" required></div>
+      <div><label for="cContact">Telefon oder E-Mail</label><input id="cContact" required></div>
+      <div><label for="cText">Ihr Anliegen</label><textarea id="cText" required></textarea></div>
+      <button class="submit-btn" type="submit">Nachricht per E-Mail vorbereiten</button>
+      <p class="small-note">Öffnet Ihr E-Mail-Programm mit einer Nachricht an info@maler-knoll.de.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<div class="legal-sec">
+  <div class="wrap">
+    <div id="impressum">
+      <h3>Impressum</h3>
+      <p>Verantwortlich: Maler Knoll e.K., ehem. Feige, Inhaber: Alexander Knoll, Albert-Einstein-Str. 3, 87437 Kempten · Telefon: +49 831 52726180 · E-Mail: info@maler-knoll.de · Sitz der Gesellschaft: Kempten · Registergericht Kempten HRB 11023 · Steuer-Nr. 127/237/80029. (Weitere Angaben und Haftungshinweise werden aus dem bestehenden Impressum von maler-knoll.de übernommen.)</p>
+    </div>
+    <div id="datenschutz">
+      <h3>Datenschutz</h3>
+      <p>Die bestehende Datenschutzerklärung von maler-knoll.de (IONOS-Hosting) wird für die Veröffentlichung übernommen.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot-flex">
+    <div>
+      <a href="#impressum">Impressum</a>
+      <a href="#datenschutz">Datenschutz</a>
+    </div>
+    <span>© Maler Feige &amp; Knoll · Kempten</span>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Bildansicht">
+  <button id="lbClose" type="button" aria-label="Schließen">&times;</button>
+  <img id="lbImg" src="" alt="">
+</div>
+
+<script>
+  var hdr = document.getElementById("hdr");
+  function onScroll() { hdr.classList.toggle("scrolled", window.scrollY > 8); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  var menuDropdown = document.getElementById("menuDropdown");
+  var menuBtn = document.getElementById("menuBtn");
+  menuBtn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    var open = menuDropdown.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  menuDropdown.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      menuDropdown.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    });
+  });
+  document.addEventListener("click", function (e) {
+    if (!menuDropdown.contains(e.target)) {
+      menuDropdown.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  document.querySelectorAll(".acc-trigger").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var item = btn.parentElement;
+      var isOpen = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+  });
+
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add("in");
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  var lb = document.getElementById("lb");
+  var lbImg = document.getElementById("lbImg");
+  document.querySelectorAll(".tile").forEach(function (tile) {
+    tile.addEventListener("click", function () {
+      var img = tile.querySelector("img");
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lb.classList.add("open");
+    });
+  });
+  document.getElementById("lbClose").addEventListener("click", function () { lb.classList.remove("open"); });
+  lb.addEventListener("click", function (e) { if (e.target === lb) lb.classList.remove("open"); });
+
+  document.getElementById("mailForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var body = "Name: " + document.getElementById("cName").value +
+               "\nKontakt: " + document.getElementById("cContact").value +
+               "\n\n" + document.getElementById("cText").value;
+    window.location.href = "mailto:info@maler-knoll.de" +
+      "?subject=" + encodeURIComponent("Anfrage über die Webseite") +
+      "&body=" + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>

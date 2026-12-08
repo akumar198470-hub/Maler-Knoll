@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maler Knoll e.K. | ehem. Feige | Kempten</title>
 <meta name="description" content="Maler Knoll e.K. (ehem. Feige) in Kempten: Raumgestaltung, Kalkpresstechnik, Bodenbeläge, Wärmedämmung, Schimmel- und Betonsanierung in dritter Generation.">
-<script>document.documentElement.classList.add('js');</script>
 <style>
   :root {
     --plum-deep: #151018;
@@ -32,7 +31,6 @@
     font-family: var(--sans);
     color: var(--linen);
     background-color: var(--plum-wall);
-    /* Organische Farbverläufe wie lasierte Wandflächen statt Tech-Raster */
     background-image:
       radial-gradient(ellipse at 14% 12%, rgba(232, 72, 38, 0.13) 0%, transparent 48%),
       radial-gradient(ellipse at 86% 24%, rgba(92, 62, 138, 0.22) 0%, transparent 52%),
@@ -42,7 +40,6 @@
     position: relative;
   }
 
-  /* Feine mineralische Kalkputz-Körnung über die gesamte Seite */
   body::before {
     content: "";
     position: fixed;
@@ -67,12 +64,11 @@
     border-bottom: 2px solid var(--terracotta);
   }
 
-  /* Kopfzeile */
   header {
     position: sticky;
     top: 0;
     z-index: 45;
-    background: rgba(29, 22, 33, 0.92);
+    background: rgba(29, 22, 33, 0.94);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
     transition: box-shadow .3s var(--ease);
@@ -135,7 +131,6 @@
   }
   .tel-btn:hover { background: #c93718; transform: translateY(-1px); }
 
-  /* Hover-Menü-Ordner */
   .menu-dropdown { position: relative; }
   .menu-pill {
     display: inline-flex;
@@ -212,7 +207,6 @@
   }
   .dropdown-panel a:hover span { opacity: 1; }
 
-  /* 1. Hero: Handwerkliche Pinselstrich-Inszenierung */
   .hero-atelier {
     padding: 68px 0 76px;
     border-bottom: 1px solid var(--border);
@@ -294,7 +288,6 @@
   }
   .btn-outline-warm:hover { border-color: var(--ochre); background: rgba(217, 160, 102, 0.12); }
 
-  /* Rechts: Schmetterling auf lasiertem Farbkreis */
   .hero-butterfly-stage {
     display: flex;
     flex-direction: column;
@@ -336,7 +329,6 @@
     text-align: center;
   }
 
-  /* Darunter: Die 4 Stilarten als handwerkliche Farbmusterkarten */
   .styles-strip {
     margin-top: 48px;
     padding-top: 26px;
@@ -381,7 +373,6 @@
     font-weight: 600;
   }
 
-  /* Gemeinsame Sektionsstile */
   .section { padding: 84px 0; }
   .section-tinted {
     background-color: var(--plum-surface);
@@ -415,7 +406,6 @@
   }
   .sec-hint { margin: 0; font-size: 14px; color: var(--muted); }
 
-  /* 2. Portrait & Netzwerk */
   .portrait-band {
     display: grid;
     grid-template-columns: 1.15fr .85fr;
@@ -450,7 +440,6 @@
   }
   .portrait-highlight strong { color: var(--linen); }
 
-  /* 3. Galerie (Mosaik) */
   .mosaic {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
@@ -498,7 +487,6 @@
     backdrop-filter: blur(4px);
   }
 
-  /* 4. Leistungen als aufklappbares Musterbuch (Akkordeon) */
   .musterbuch-layout {
     display: grid;
     grid-template-columns: .82fr 1.18fr;
@@ -632,7 +620,6 @@
     margin-right: 6px;
   }
 
-  /* 5. Kontakt */
   .contact-split {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -689,7 +676,6 @@
   .submit-btn:hover { background: #c93718; transform: translateY(-2px); }
   .small-note { margin: 0; font-size: 12.5px; color: var(--muted); }
 
-  /* Rechtliches & Footer */
   .legal-sec {
     background: var(--plum-surface);
     border-top: 1px solid var(--border);
@@ -710,7 +696,6 @@
   footer a { color: var(--linen); margin-right: 18px; text-decoration: none; }
   footer a:hover { text-decoration: underline; }
 
-  /* Lightbox */
   .lb {
     position: fixed;
     inset: 0;
@@ -736,13 +721,12 @@
     cursor: pointer;
   }
 
-  /* Scroll-Transitions */
-  .js .reveal {
-    opacity: 0;
-    transform: translateY(22px);
-    transition: opacity .75s var(--ease), transform .75s var(--ease);
+  /* Immer sichtbar, kein dauerhaftes opacity: 0 */
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: opacity .5s var(--ease), transform .5s var(--ease);
   }
-  .js .reveal.in { opacity: 1; transform: none; }
 
   @media (max-width: 900px) {
     .hero-grid, .musterbuch-layout, .portrait-band, .contact-split { grid-template-columns: 1fr; }
@@ -757,7 +741,6 @@
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
-    .js .reveal { opacity: 1; transform: none; }
   }
 </style>
 </head>
@@ -815,7 +798,6 @@
 
 <main id="top">
 
-<!-- 1. Hero: Warmer Kalkputz-Look mit Pinselstrich, Schmetterling & Farbmusterkarten -->
 <section class="hero-atelier">
   <div class="wrap">
     <div class="hero-grid">
@@ -863,7 +845,6 @@
   </div>
 </section>
 
-<!-- 2. Portrait & Netzwerk -->
 <section id="portrait" class="section section-tinted">
   <div class="wrap portrait-band">
     <div class="reveal">
@@ -880,7 +861,6 @@
   </div>
 </section>
 
-<!-- 3. Galerie (Mosaik mit allen 9 Projektfotos) -->
 <section id="galerie" class="section">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -905,11 +885,213 @@
   </div>
 </section>
 
-<!-- 4. Leistungen als aufklappbares Musterbuch (Akkordeon) -->
 <section id="leistungen" class="section section-tinted">
   <div class="wrap musterbuch-layout">
     <div class="musterbuch-intro reveal">
       <div>
         <p class="kicker">Leistungen</p>
         <h2>Alles, damit Sie sich in Ihren vier Wänden wohlfühlen.</h2>
-        <p
+        <p>Öffnen Sie die einzelnen Bereiche, um alle Arbeiten von Maler Knoll e.K. im Überblick zu sehen.</p>
+      </div>
+
+      <div class="kalk-card">
+        <svg viewBox="0 0 80 68" aria-hidden="true">
+          <path d="M38 30 C16 12, 3 22, 13 38 C19 47, 32 41, 38 34 Z" fill="#ffffff"/>
+          <path d="M38 34 C18 40, 16 54, 30 57 C37 58, 40 46, 38 34 Z" fill="#ffffff"/>
+          <path d="M42 29 C54 4, 73 7, 68 26 C64 38, 50 37, 42 33 Z" fill="#ffffff"/>
+          <path d="M42 33 C59 35, 67 49, 53 55 C44 59, 41 46, 42 33 Z" fill="#ffffff"/>
+        </svg>
+        <h3>Kalkpresstechnik – Stucco Antico &amp; Stucco Veneziano</h3>
+        <p>Eine kreative Wandgestaltung, die schon seit der Antike verwendet wird. Durch Kreativität und jahrelange Weiterentwicklung lassen sich Form und Farbe heute ganz individuell anpassen.</p>
+      </div>
+    </div>
+
+    <div class="accordion reveal">
+      <div class="acc-item">
+        <button class="acc-trigger" type="button" aria-expanded="false">
+          <span class="acc-label">
+            <span class="acc-title">Raumgestaltung</span>
+            <span class="acc-sub">Wandgestaltung, Tapeten &amp; besondere Oberflächen</span>
+          </span>
+          <span class="acc-plus">+</span>
+        </button>
+        <div class="acc-body">
+          <ul>
+            <li>Klassische Wandgestaltung</li>
+            <li>Trendige Tapeten</li>
+            <li>Ausgefallene Oberflächen (z. B. Kalkpresstechnik)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger" type="button" aria-expanded="false">
+          <span class="acc-label">
+            <span class="acc-title">Bodenbeläge</span>
+            <span class="acc-sub">Holz, Laminat, Design-Beläge &amp; Kalkspachtelböden</span>
+          </span>
+          <span class="acc-plus">+</span>
+        </button>
+        <div class="acc-body">
+          <ul>
+            <li>Holz</li>
+            <li>Laminat</li>
+            <li>Design-Beläge</li>
+            <li>Hochwertige, gespachtelte Bodenbeläge auf Kalkbasis</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger" type="button" aria-expanded="false">
+          <span class="acc-label">
+            <span class="acc-title">Rund ums Haus</span>
+            <span class="acc-sub">Wärmedämmung, Fassade am PC, Balkon, Beton &amp; Böden</span>
+          </span>
+          <span class="acc-plus">+</span>
+        </button>
+        <div class="acc-body">
+          <ul>
+            <li>Wärmedämmverbundsystem</li>
+            <li>Fassadengestaltung (am PC)</li>
+            <li>Balkon und Betonsanierung</li>
+            <li>Bodenbeschichtungen</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-trigger" type="button" aria-expanded="false">
+          <span class="acc-label">
+            <span class="acc-title">Raumklima &amp; Sonstiges</span>
+            <span class="acc-sub">Entfeuchtung, Schimmel, Natursteinimitation &amp; Holz</span>
+          </span>
+          <span class="acc-plus">+</span>
+        </button>
+        <div class="acc-body">
+          <ul>
+            <li>Entfeuchtung bei Wasserschäden</li>
+            <li>Schimmelsanierung</li>
+            <li>Natursteinimitation (kein Kunststoff)</li>
+            <li>Renovierung sämtlicher äußeren Holzflächen</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="section">
+  <div class="wrap contact-split">
+    <div class="contact-details reveal">
+      <p class="kicker">Kontakt</p>
+      <h2>Wir freuen uns auf Sie.</h2>
+      <p><strong>Maler Knoll e.K.</strong><br>
+         ehem. Feige<br>
+         Albert-Einstein-Str. 3<br>
+         87437 Kempten</p>
+      <p>Tel. <a href="tel:+4983152726180">0831 / 52726180</a><br>
+         mobil: <a href="tel:+491708240901">0170 / 8240901</a><br>
+         E-Mail: <a href="mailto:info@maler-knoll.de">info@maler-knoll.de</a><br>
+         <a href="https://www.maler-knoll.de" target="_blank" rel="noopener">www.maler-knoll.de</a></p>
+    </div>
+
+    <form class="contact-form reveal" id="mailForm">
+      <div><label for="cName">Name</label><input id="cName" required></div>
+      <div><label for="cContact">Telefon oder E-Mail</label><input id="cContact" required></div>
+      <div><label for="cText">Ihr Anliegen</label><textarea id="cText" required></textarea></div>
+      <button class="submit-btn" type="submit">Nachricht per E-Mail vorbereiten</button>
+      <p class="small-note">Öffnet Ihr E-Mail-Programm mit einer Nachricht an info@maler-knoll.de.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<div class="legal-sec">
+  <div class="wrap">
+    <div id="impressum">
+      <h3>Impressum</h3>
+      <p>Verantwortlich: Maler Knoll e.K., ehem. Feige, Inhaber: Alexander Knoll, Albert-Einstein-Str. 3, 87437 Kempten · Telefon: +49 831 52726180 · E-Mail: info@maler-knoll.de · Sitz der Gesellschaft: Kempten · Registergericht Kempten HRB 11023 · Steuer-Nr. 127/237/80029. (Weitere Angaben und Haftungshinweise werden aus dem bestehenden Impressum von maler-knoll.de übernommen.)</p>
+    </div>
+    <div id="datenschutz">
+      <h3>Datenschutz</h3>
+      <p>Die bestehende Datenschutzerklärung von maler-knoll.de (IONOS-Hosting) wird für die Veröffentlichung übernommen.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot-flex">
+    <div>
+      <a href="#impressum">Impressum</a>
+      <a href="#datenschutz">Datenschutz</a>
+    </div>
+    <span>© Maler Feige &amp; Knoll · Kempten</span>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Bildansicht">
+  <button id="lbClose" type="button" aria-label="Schließen">&times;</button>
+  <img id="lbImg" src="" alt="">
+</div>
+
+<script>
+  var hdr = document.getElementById("hdr");
+  function onScroll() { hdr.classList.toggle("scrolled", window.scrollY > 8); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  var menuDropdown = document.getElementById("menuDropdown");
+  var menuBtn = document.getElementById("menuBtn");
+  menuBtn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    var open = menuDropdown.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  menuDropdown.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      menuDropdown.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    });
+  });
+  document.addEventListener("click", function (e) {
+    if (!menuDropdown.contains(e.target)) {
+      menuDropdown.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  document.querySelectorAll(".acc-trigger").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var item = btn.parentElement;
+      var isOpen = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+  });
+
+  var lb = document.getElementById("lb");
+  var lbImg = document.getElementById("lbImg");
+  document.querySelectorAll(".tile").forEach(function (tile) {
+    tile.addEventListener("click", function () {
+      var img = tile.querySelector("img");
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lb.classList.add("open");
+    });
+  });
+  document.getElementById("lbClose").addEventListener("click", function () { lb.classList.remove("open"); });
+  lb.addEventListener("click", function (e) { if (e.target === lb) lb.classList.remove("open"); });
+
+  document.getElementById("mailForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var body = "Name: " + document.getElementById("cName").value +
+               "\nKontakt: " + document.getElementById("cContact").value +
+               "\n\n" + document.getElementById("cText").value;
+    window.location.href = "mailto:info@maler-knoll.de" +
+      "?subject=" + encodeURIComponent("Anfrage über die Webseite") +
+      "&body=" + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>

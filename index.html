@@ -48,7 +48,6 @@
     border-bottom: 2px solid var(--coral);
   }
 
-  /* Kopfzeile mit kompaktem Hover-Dropdown-Menü */
   header {
     position: sticky;
     top: 0;
@@ -64,7 +63,7 @@
     align-items: center;
     justify-content: space-between;
     min-height: 76px;
-    gap: 16px;
+    gap: 12px;
   }
   .brand {
     display: inline-flex;
@@ -101,7 +100,7 @@
   .header-controls {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
   }
   .tel-btn {
     background: var(--violet);
@@ -116,18 +115,15 @@
   }
   .tel-btn:hover { background: var(--coral); }
 
-  /* Hover-Menü-Ordner */
-  .menu-dropdown {
-    position: relative;
-  }
+  .menu-dropdown { position: relative; }
   .menu-pill {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
     background: var(--white);
     border: 1.5px solid var(--violet);
     color: #ffffff;
-    padding: 9px 18px;
+    padding: 9px 16px;
     border-radius: 4px;
     font: inherit;
     font-size: 14.5px;
@@ -195,7 +191,6 @@
   }
   .dropdown-panel a:hover span { opacity: 1; }
 
-  /* 1. Hero: Links Slogan, rechts großer Schmetterling, darunter kleine 4 Stilarten */
   .hero-atelier {
     padding: 68px 0 76px;
     border-bottom: 1px solid var(--border);
@@ -266,7 +261,6 @@
   }
   .btn-outline-coral:hover { background: var(--coral); color: #fff; }
 
-  /* Rechts: Großer Schmetterling als zentrales Emblem */
   .hero-butterfly-stage {
     display: flex;
     flex-direction: column;
@@ -304,7 +298,6 @@
     text-align: center;
   }
 
-  /* Darunter: Die 4 Stilarten klein & fein */
   .styles-strip {
     margin-top: 48px;
     padding-top: 24px;
@@ -347,7 +340,6 @@
     font-weight: 700;
   }
 
-  /* Gemeinsame Sektionsstile */
   .section { padding: 84px 0; }
   .section-white { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
   .sec-head {
@@ -376,7 +368,6 @@
   }
   .sec-hint { margin: 0; font-size: 14px; color: var(--muted); }
 
-  /* 2. Portrait & Netzwerk */
   .portrait-band {
     display: grid;
     grid-template-columns: 1.15fr .85fr;
@@ -411,7 +402,6 @@
   }
   .portrait-highlight strong { color: #ffffff; }
 
-  /* 3. Galerie (Mosaik) */
   .mosaic {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
@@ -457,7 +447,6 @@
     font-weight: 600;
   }
 
-  /* 4. Leistungen als aufklappbares Musterbuch (Akkordeon) */
   .musterbuch-layout {
     display: grid;
     grid-template-columns: .82fr 1.18fr;
@@ -591,10 +580,9 @@
     margin-right: 6px;
   }
 
-  /* 5. Kontakt */
   .contact-split {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1.1fr;
     gap: 48px;
     align-items: start;
   }
@@ -621,6 +609,18 @@
     display: grid;
     gap: 14px;
   }
+  .form-intro-copy {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.55;
+  }
+  .form-intro-copy strong {
+    display: block;
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
   label { display: block; font-size: 13.5px; font-weight: 600; color: #ffffff; margin-bottom: 5px; }
   input, textarea {
     width: 100%;
@@ -646,9 +646,18 @@
     transition: background .25s var(--ease), transform .25s var(--ease);
   }
   .submit-btn:hover { background: var(--coral); transform: translateY(-2px); }
-  .small-note { margin: 0; font-size: 12.5px; color: var(--muted); }
+  .small-note { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
+  .privacy-box {
+    border-top: 1px solid var(--border);
+    padding-top: 12px;
+    display: grid;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .privacy-box p { margin: 0; }
 
-  /* Rechtliches & Footer */
   .legal-sec {
     background: var(--violet-tint);
     border-top: 1px solid var(--border);
@@ -669,7 +678,6 @@
   footer a { color: #fff; margin-right: 18px; text-decoration: none; }
   footer a:hover { text-decoration: underline; }
 
-  /* Lightbox */
   .lb {
     position: fixed;
     inset: 0;
@@ -701,7 +709,12 @@
     .tile, .tile.wide { grid-column: span 6; aspect-ratio: 4 / 3; }
   }
   @media (max-width: 560px) {
-    .tel-btn { display: none; }
+    .wrap { padding: 0 14px; }
+    .brand-emblem { width: 42px; height: 36px; }
+    .brand-words .w1 { font-size: 14px; }
+    .brand-words .w2 { font-size: 16px; }
+    .tel-btn { padding: 8px 10px; font-size: 12px; }
+    .menu-pill { padding: 8px 11px; font-size: 12.5px; gap: 6px; }
     .styles-strip { grid-template-columns: 1fr; }
     .tile, .tile.wide { grid-column: span 12; }
   }
@@ -765,7 +778,6 @@
 
 <main id="top">
 
-<!-- 1. Hero: Links Slogan, rechts großer Schmetterling, darunter kleine 4 Stilarten -->
 <section class="hero-atelier">
   <div class="wrap">
     <div class="hero-grid">
@@ -804,7 +816,6 @@
   </div>
 </section>
 
-<!-- 2. Portrait & Netzwerk -->
 <section id="portrait" class="section section-white">
   <div class="wrap portrait-band">
     <div>
@@ -821,7 +832,6 @@
   </div>
 </section>
 
-<!-- 3. Galerie (Mosaik mit allen 9 Projektfotos) -->
 <section id="galerie" class="section">
   <div class="wrap">
     <div class="sec-head">
@@ -846,7 +856,6 @@
   </div>
 </section>
 
-<!-- 4. Leistungen als aufklappbares Musterbuch (Akkordeon) -->
 <section id="leistungen" class="section section-white">
   <div class="wrap musterbuch-layout">
     <div class="musterbuch-intro">
@@ -943,12 +952,12 @@
   </div>
 </section>
 
-<!-- 5. Kontakt -->
 <section id="kontakt" class="section">
   <div class="wrap contact-split">
     <div class="contact-details">
       <p class="kicker">Kontakt</p>
       <h2>Wir freuen uns auf Sie.</h2>
+      <p>Haben Sie Fragen, Anregungen, Wünsche oder möchten Sie einen persönlichen Termin mit uns vereinbaren? Sie möchten ein individuelles Angebot? Dann nehmen Sie Kontakt mit uns auf, wir freuen uns auf Sie!</p>
       <p><strong>Maler Knoll e.K.</strong><br>
          ehem. Feige<br>
          Albert-Einstein-Str. 3<br>
@@ -960,11 +969,20 @@
     </div>
 
     <form class="contact-form" id="mailForm">
-      <div><label for="cName">Name</label><input id="cName" required></div>
-      <div><label for="cContact">Telefon oder E-Mail</label><input id="cContact" required></div>
-      <div><label for="cText">Ihr Anliegen</label><textarea id="cText" required></textarea></div>
-      <button class="submit-btn" type="submit">Nachricht per E-Mail vorbereiten</button>
-      <p class="small-note">Öffnet Ihr E-Mail-Programm mit einer Nachricht an info@maler-knoll.de.</p>
+      <div class="form-intro-copy">
+        <strong>Kontaktformular</strong>
+        Haben Sie Fragen, Anregungen, Wünsche oder möchten Sie einen persönlichen Termin mit uns vereinbaren?
+      </div>
+      <div><label for="cName">Name: *</label><input id="cName" required></div>
+      <div><label for="cContact">E-Mail-Adresse: *</label><input id="cContact" type="email" required></div>
+      <div><label for="cText">Nachricht: *</label><textarea id="cText" required></textarea></div>
+      <p class="small-note">Hinweis: Felder, die mit * bezeichnet sind, sind Pflichtfelder.</p>
+      <button class="submit-btn" type="submit">Formular senden</button>
+      <div class="privacy-box">
+        <p>Per Kontaktformular übermittelte Daten werden einschließlich Ihrer Kontaktdaten gespeichert, um Ihre Anfrage bearbeiten zu können oder um für Anschlussfragen bereitzustehen. Eine Weitergabe dieser Daten findet ohne Ihre Einwilligung nicht statt.</p>
+        <p>Die Verarbeitung der in das Kontaktformular eingegebenen Daten erfolgt ausschließlich auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Ein Widerruf Ihrer bereits erteilten Einwilligung ist jederzeit möglich. Für den Widerruf genügt eine formlose Mitteilung per E-Mail. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitungsvorgänge bleibt vom Widerruf unberührt.</p>
+        <p>Über das Kontaktformular übermittelte Daten verbleiben bei uns, bis Sie uns zur Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder keine Notwendigkeit der Datenspeicherung mehr besteht.</p>
+      </div>
     </form>
   </div>
 </section>
@@ -1049,7 +1067,7 @@
   document.getElementById("mailForm").addEventListener("submit", function (e) {
     e.preventDefault();
     var body = "Name: " + document.getElementById("cName").value +
-               "\nKontakt: " + document.getElementById("cContact").value +
+               "\nE-Mail-Adresse: " + document.getElementById("cContact").value +
                "\n\n" + document.getElementById("cText").value;
     window.location.href = "mailto:info@maler-knoll.de" +
       "?subject=" + encodeURIComponent("Anfrage über die Webseite") +
